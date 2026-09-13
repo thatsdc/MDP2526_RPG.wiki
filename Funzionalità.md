@@ -1,6 +1,6 @@
 ## Funzionalità Implementate: Approfondimento Tecnico
 
-Il progetto *The Village Defender* non è semplicemente un gioco 2D, ma un'architettura modulare progettata per gestire rendering grafico, logica di esplorazione e combattimento in modo disaccoppiato. Di seguito sono illustrate le principali funzionalità dal punto di vista tecnico e operativo.
+Il progetto *The Village Defender* usa un architettura modulare progettata per gestire rendering grafico, logica di esplorazione e combattimento in modo disaccoppiato. Di seguito sono illustrate le principali funzionalità dal punto di vista tecnico e operativo.
 
 ### 1. Motore di Esplorazione e Generazione (Map Engine)
 Il sistema gestisce l'ambiente di gioco non come un'immagine statica, ma come una griglia bidimensionale interattiva supervisionata dal `MapManager`.
