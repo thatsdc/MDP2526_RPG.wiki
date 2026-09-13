@@ -8,7 +8,7 @@ Questo pacchetto contiene le classi che gestiscono lo stato interno del gioco, t
 *   **MapManager**:
     *   *Ruolo:* Motore logico della fase di esplorazione.
     *   *Campi e Stato:* Mantiene le coordinate del giocatore (`MapCharacter`), la lista dei nemici (`MapEnemy`) e una matrice booleana (`crushedWheatMap`) per tracciare i tile calpestati.
-    *   *Logica:* Elabora gli input della tastiera calcolando le nuove coordinate tramite formule matematiche, gestisce i limiti fisici della mappa e la generazione procedurale dei nemici (`generateRandomEnemies`).
+    *   *Logica:* Elabora gli input della tastiera, gestisce i limiti fisici della mappa e la generazione procedurale dei nemici (`generateRandomEnemies`).
 *   **CombatManager**:
     *   *Ruolo:* Motore del sistema di combattimento a turni.
     *   *Stato:* Traccia i punti vita attuali e massimi, il punteggio accumulato e le statistiche dei combattenti.
