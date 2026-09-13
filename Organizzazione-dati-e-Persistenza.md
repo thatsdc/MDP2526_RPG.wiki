@@ -1,6 +1,6 @@
 ## Organizzazione Dati e Persistenza
 
-La gestione dei dati in *The Village Defender* è stata progettata per essere robusta, facilmente estensibile e sicura. Il sistema abbandona i tradizionali approcci manuali in favore della serializzazione in formato JSON, ideale per mappare direttamente le strutture gerarchiche degli oggetti Java (POJO).
+La gestione dei dati in *The Village Defender* è stata progettata per essere robusta, facilmente estensibile e sicura.
 
 ### 1. Architettura dei File e File System
 A differenza delle risorse statiche (immagini, CSS) che risiedono in sola lettura in `src/main/resources`, i dati dinamici generati dal giocatore vengono salvati nel file system locale, all'interno di una cartella di lavoro dedicata (`storage/`).
