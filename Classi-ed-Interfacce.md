@@ -12,7 +12,7 @@ Questo pacchetto contiene le classi che gestiscono lo stato interno del gioco, t
 *   **CombatManager**:
     *   *Ruolo:* Motore del sistema di combattimento a turni.
     *   *Stato:* Traccia i punti vita attuali e massimi, il punteggio accumulato e le statistiche dei combattenti.
-    *   *Logica:* Implementa le regole matematiche dei turni (`playTurn`) valutando l'efficacia delle mosse (`ActionType.ATTACK`, `DEFENSE`, `CUNNING`) e genera dinamicamente il testo della cronaca di battaglia (`gameMessage`).
+    *   *Logica:* Implementa le regole dei turni (`playTurn`) valutando l'efficacia delle mosse (`ActionType.ATTACK`, `DEFENSE`, `CUNNING`) e genera dinamicamente il testo della cronaca di battaglia (`gameMessage`).
 *   **SettingsManager**:
     *   *Ruolo:* Gestione globale delle configurazioni dell'applicazione (es. risoluzione video).
     *   *Stato:* Mantiene il riferimento ai dati di configurazione (`Settings`) gestiti tramite `JSONPersistence` e agisce direttamente sullo `Stage` principale di JavaFX.
