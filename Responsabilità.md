@@ -1,4 +1,4 @@
-## Responsabilità
+## Architettura e Design Pattern
 
 Il sistema è progettato per garantire una rigorosa separazione tra logica di business, persistenza e presentazione visiva.
 
