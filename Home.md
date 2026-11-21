@@ -33,7 +33,12 @@ cd MDP2526_RPG
 
 ## 🤖 Uso di strumenti di AI
 
-Per lo sviluppo di questo progetto è stato utilizzato Gemini (Google AI) come assistente alla programmazione. L'intelligenza artificiale è stata impiegata come supporto tecnico per superare ostacoli implementativi e ottimizzare l'interfaccia, mantenendo la totale paternità logica, architetturale e creativa del software.
+Per lo sviluppo di questo progetto è stato utilizzato Gemini (Google AI) come assistente alla programmazione. 
+L'AI è stata impiegata per diverse task durante lo sviluppo del software, tra queste emergono:
+ - Throubleshooting e supporto tecnico utile al superamento di ostacoli implementativi
+ - Consigli e brainstorming riguardanti la struttura/architettura del progetto
+ - Generazione di Immagini/Sprite utilizzati all'interno del videogioco
+ - Styling di componenti JavaFX utilizzati nei menu di gioco e nel gameplay
 
 ---
 📌 *Per una descrizione più dettagliata o esempi specifici, consultare la Wiki del repository.*
