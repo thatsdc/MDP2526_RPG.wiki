@@ -61,6 +61,6 @@ Raccoglie i tipi enumerati per eliminare le stringhe hardcoded (magic strings) e
 *   **TurnResult**:
     *   *Ruolo:* Classifica matematicamente l'esito dello scontro tra le mosse contrapposte (`WIN`, `LOSE`, `DRAW`).
     *   *Utilizzo:* Letto dalla logica interna del `CombatManager` per determinare a quale personaggio scalare i punti vita e quale messaggio di cronaca generare.
-*   **EnemyType**:
-    *   *Ruolo:* Catalogo delle entità ostili previste dal gioco (`SKELETON`, `ZOMBIE`, `MERFOLK`).
-    *   *Utilizzo:* Impiegato nel `MapManager` durante la generazione casuale (`generateRandomEnemies`) e usato per caricare dinamicamente gli asset visivi corretti nel `CombatScreen`.
+*   **Direction**:
+    *   *Ruolo:* Definisce le direzioni dove il Personaggio può muoversi (`UP`, `DOWN`, `LEFT`, `RIGHT`).
+    *   *Utilizzo:* Impiegato nel `MapController` all'interno di handleKeyPress e all'interno di movePlayer per calcolare la nuova posizione del MapCharacter.
