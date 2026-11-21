@@ -10,7 +10,7 @@ Grazie al sistema di routing centralizzato e basato su Enum, aggiungere una nuov
 
 ### 2. Estensione dei Characters:
 L'architettura permette l'aggiunta di nuovi nemici senza la necessità di modificare il codice esistente:
-* **Nuovi Tipi di Nemici:** Per introdurre un nuovo avversario (es. un *DRAGON*) è necessario aggiungere un nuovo oggetto al file `resources/data/enemies.json`. Li bisognerà definire le sue statistiche di base e inserire i suoi relativi assets all'interno di `resources/characters`. `EnemyRegistry` lo rileverà e `MapManager` e `CombatManager` potranno generarlo proceduralmente senza ulteriori modifiche.
+* **Nuovi Tipi di Nemici:** Per introdurre un nuovo avversario (es. un *DRAGON*) è necessario aggiungere un nuovo oggetto al file `resources/data/enemies.json`. Li bisognerà definire le sue statistiche di base e inserire i suoi relativi assets all'interno di `resources/characters`. `EnemyRegistry` lo rileverà e `MapManager` e `CombatManager` potranno generarlo senza ulteriori modifiche.
 
 ### 3. Evoluzione del Sistema di Persistenza
 L'attuale sistema di salvataggio è basato su file locali (`JSONPersistence`). Se in futuro si volesse migrare verso un Database SQL o un'API Cloud:
