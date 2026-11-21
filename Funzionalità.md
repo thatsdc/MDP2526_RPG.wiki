@@ -4,7 +4,7 @@ Il progetto *The Village Defender* usa un architettura modulare progettata per g
 
 ### 1. Motore di Esplorazione e Generazione (Map Engine)
 Il sistema gestisce l'ambiente di gioco non come un'immagine statica, ma come una griglia bidimensionale interattiva supervisionata dal `MapManager`.
-*   **Generazione Procedurale:** I nemici vengono istanziati sulla mappa in posizioni casuali (`generateRandomEnemies`), calcolando le collisioni per evitare sovrapposizioni e garantire una distribuzione corretta nell'area esplorabile.
+*   **Generazione Procedurale:** I nemici vengono istanziati sulla mappa in posizioni casuali (`generateRandomEnemies`), inoltre viene evitato che un nemico sia posizionato nella posizione iniziale del giocatore.
 *   **Tracking dello Spazio:** Il sistema mantiene una matrice di stato interna (`crushedWheatMap`) che registra le coordinate calpestate dal giocatore (`MapCharacter`). Questo permette alla View di aggiornare dinamicamente il rendering visivo del terreno (es. grano schiacciato) in base allo storico dei movimenti.
 *   **Gestione delle Collisioni:** L'interazione con i nemici (che innesca il passaggio allo stato di combattimento) viene calcolata tramite l'intersezione matematica delle coordinate sulla griglia di gioco.
 
