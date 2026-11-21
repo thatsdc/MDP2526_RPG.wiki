@@ -7,7 +7,7 @@ Il sistema è progettato per garantire una rigorosa separazione tra logica di bu
   * **View (`screens`):** Si occupa esclusivamente del rendering ibrido (Canvas 2D e layout JavaFX). Non prende decisioni: si limita a mostrare i dati ricevuti e catturare gli input.
   * **Controller (`controllers`):** Mediatori che elaborano l'input utente, invocano i metodi del Model e innescano gli aggiornamenti della View o i cambi di scena.
 
-* **Routing Centralizzato e State Payload**
+* **Routing e Session Centralizzati**
   * **`GameNavigation`:** Agisce come router dell'applicazione orchestrando i cambi di scena tramite l'enum `Route`.
   * **`GameSession`:** Le varie Screen del videogioco comunicano usando una variabile globale il quale ha il compito di memorizzare varie informazioni importanti tra cui `playerName`, `score`, `playerPosition` and `currentEnemy`.
 
