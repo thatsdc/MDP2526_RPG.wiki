@@ -7,7 +7,7 @@ Questo pacchetto contiene le classi che gestiscono lo stato interno del gioco, t
 
 *   **MapManager**:
     *   *Ruolo:* Motore logico della fase di esplorazione.
-    *   *Campi e Stato:* Mantiene le coordinate del giocatore (`MapCharacter`), la lista dei nemici (`MapEnemy`) e una matrice booleana (`crushedWheatMap`) per tracciare i tile calpestati.
+    *   *Campi e Stato:* Mantiene la sessione (`GameSession`), la lista dei nemici (`MapEnemy`) e una matrice booleana (`crushedWheatMap`) per tracciare i tile calpestati.
     *   *Logica:* Elabora gli input della tastiera, gestisce i limiti fisici della mappa e la generazione procedurale dei nemici (`generateRandomEnemies`).
 *   **CombatManager**:
     *   *Ruolo:* Motore del sistema di combattimento a turni.
@@ -16,7 +16,7 @@ Questo pacchetto contiene le classi che gestiscono lo stato interno del gioco, t
 *   **SettingsManager**:
     *   *Ruolo:* Gestione globale delle configurazioni dell'applicazione (es. risoluzione video).
     *   *Stato:* Mantiene il riferimento ai dati di configurazione (`Settings`) gestiti tramite `JSONPersistence` e agisce direttamente sullo `Stage` principale di JavaFX.
-    *   *Logica:* In fase di avvio tenta il caricamento delle impostazioni salvate; in caso di assenza, istanzia un file di default. Espone metodi protetti da validazione (`setScreenResolution`) che controllano l'input contro una lista di risoluzioni supportate (`AVAILABLE_RESOLUTIONS`), applicano il ridimensionamento della finestra e salvano il nuovo stato su disco istantaneamente.
+    *   *Logica:* In fase di avvio tenta il caricamento delle impostazioni salvate; in caso di assenza, istanzia un file di default. Espone metodi protetti da validazione (`setResolution`) che controllano l'input contro una lista di risoluzioni supportate, applicano il ridimensionamento della finestra e salvano il nuovo stato su disco istantaneamente.
 
 ### 2. Package `persistence` (Livello di Data Access)
 Isola completamente le operazioni di Input/Output verso il File System, permettendo salvataggio e caricamento dello stato.
