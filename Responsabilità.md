@@ -9,7 +9,7 @@ Il sistema è progettato per garantire una rigorosa separazione tra logica di bu
 
 * **Routing Centralizzato e State Payload**
   * **`GameNavigation`:** Agisce come router dell'applicazione orchestrando i cambi di scena tramite l'enum `Route`.
-  * **Isolamento dello Stato:** Invece di affidarsi a instabili variabili globali (Singleton), i dati di contesto (punteggio, posizione, nemico) vengono trasferiti tra le schermate in modo sicuro tramite un pacchetto dati (`Map<String, String>`), garantendo che ogni vista sia indipendente.
+  * **`GameSession`:** Le varie Screen del videogioco comunicano usando una variabile globale il quale ha il compito di memorizzare varie informazioni importanti tra cui `playerName`, `score`, `playerPosition` and `currentEnemy`.
 
 * **Astrazione della Persistenza (DAO)**
   * **`Persistence<T>`:** Interfaccia che disaccoppia la logica di gioco dal salvataggio su disco.
