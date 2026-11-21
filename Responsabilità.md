@@ -17,4 +17,4 @@ Il sistema è progettato per garantire una rigorosa separazione tra logica di bu
 
 * **Polimorfismo e Type-Safety**
   * **Contratto `Renderable`:** Ogni schermata implementa questa interfaccia, assumendosi l'esclusiva responsabilità di assemblare i propri nodi e restituire una `Scene` (`generateScene()`).
-  * **Enumerazioni:** L'uso estensivo di Enum (`ActionType`, `EnemyType`, `TurnResult`) sostituisce le stringhe di testo hardcoded, delegando i controlli di coerenza al compilatore e snellendo i blocchi decisionali nei Manager.
+  * **Enumerazioni:** L'uso estensivo di Enum (`ActionType`, `Direction`, `TurnResult`) sostituisce le stringhe di testo hardcoded, delegando i controlli di coerenza al compilatore e snellendo i blocchi decisionali nei Manager.
